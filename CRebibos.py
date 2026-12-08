@@ -325,7 +325,7 @@ st.markdown(
         <img src="data:image/png;base64,{LOGO_WHITE_B64}" alt="Osfama"/>
         <div>
             <h1>Controlo Financeiro</h1>
-            <p>Controlo de recibos, comerciais e pagamentos</p>
+            <p>Controlo de pagamentos Consumidor Final</p>
         </div>
     </div>
     """,
